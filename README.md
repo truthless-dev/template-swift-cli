@@ -5,7 +5,7 @@ Template for a CLI program written in Swift.
 ## Usage
 
 1. [Create a repo using this template][gh-creating-a-repository-from-a-template].
-1. Replace the below variables in each file wherein they appear with values appropriate to your project. You can get a list of the files that contain variables with something like `rg -l '\<\<[A-Z_]+\>\>'`.
+1. Replace the below variables in each file wherein they appear with values appropriate to your project. You can get a list of the files that contain variables with something like `rg --hidden -l '\<\<[A-Z_]+\>\>'`.
 1. Rename the `Sources/LIBRARY/` and `Tests/LIBRARYTests/` directories, as well as the `Tests/LIBRARYTests/LIBRARYTests.swift` file to reflect the core library's name.
 1. In the project root, run `make test && make docs` to ensure everything works as expected.
 1. Commence work on your CLI project.
